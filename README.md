@@ -1,2 +1,3 @@
 # LectaSync-release
-Download the lastest update from the app 
+
+Download the latest update from the app
